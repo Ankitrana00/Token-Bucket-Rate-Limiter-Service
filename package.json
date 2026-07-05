@@ -1,0 +1,16 @@
+{
+  "name": "rate-limiter-service",
+  "version": "1.0.0",
+  "description": "Token Bucket Rate Limiter Service using Node.js, Express, and PostgreSQL",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
